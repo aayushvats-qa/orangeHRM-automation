@@ -1,0 +1,13 @@
+# Maven build output
+target/
+
+# IntelliJ project files
+.idea/
+*.iml
+
+# Test output — generated at runtime
+test-output/
+
+# OS files
+.DS_Store
+Thumbs.db
